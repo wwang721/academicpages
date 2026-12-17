@@ -17,7 +17,7 @@ author_profile: true
 - **W. Wang** and B. A. Camley<sup>✉</sup>, *Divergence of detachment forces in the finite Voronoi model*, [manuscript in preparation (2026)](/404).
 -->
 
-- **W. Wang** and B. A. Camley<sup>✉</sup>, *Divergence of detachment forces in the finite Voronoi model*, [arXiv:2604.15481 [cond-mat.soft] (2026)](https://doi.org/10.48550/arXiv.2604.15481).
+- **W. Wang** and B. A. Camley<sup>✉</sup>, *Divergence of detachment forces in the finite Voronoi model*, [Soft Matter **22**, 8097 (2026)](https://doi.org/10.1039/D6SM00409A). **[Cover Article]**
 
 <div style="font-size:14px; color:gray; margin-left:38px; margin-bottom:27px;">
 <p style="margin-top:-12px;">

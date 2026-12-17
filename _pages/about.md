@@ -60,7 +60,7 @@ What controls whether cells - or clusters of cells - break off from an invading 
     </p>
     <span style="font-size:17px;">
     <b>W. Wang</b> and B. A. Camley<sup>✉</sup><br>
-    <a href="https://doi.org/10.48550/arXiv.2604.15481">arXiv:2604.15481 [cond-mat.soft] (2026)</a><br>
+    <a href="https://doi.org/10.1039/D6SM00409A">Soft Matter <b>22</b>, 8097 (2026)</a> <b>[Cover Article]</b><br>
     <span style="font-size:14px; color:gray;">
     <p style="margin-top:5px;">
     🎉 The associated code is wrapped up as a Python package, <a href="https://pyafv.github.io" target="_blank"><b>PyAFV</b></a>!
